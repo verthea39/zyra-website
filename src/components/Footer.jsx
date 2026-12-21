@@ -71,7 +71,8 @@ const Footer = () => {
           <p>&copy; {currentYear} ZYRA Documents Clearance Services FZ-LLC. All rights reserved.</p>
           <div className="footer-legal flex gap-4">
             <Link href="/privacy-policy">Privacy Policy</Link>
-            <a href="#">Terms of Service</a>
+            <Link href="/terms">Terms of Service</Link>
+            <Link href="/data-deletion">Data Deletion</Link>
           </div>
         </div>
       </div>
