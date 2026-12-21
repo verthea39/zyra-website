@@ -68,7 +68,7 @@ const Footer = () => {
       
       <div className="footer-bottom">
         <div className="container flex items-center justify-between">
-          <p>&copy; {currentYear} Zyra Documentation Service. All rights reserved.</p>
+          <p>&copy; {currentYear} ZYRA Documents Clearance Services FZ-LLC. All rights reserved.</p>
           <div className="footer-legal flex gap-4">
             <Link href="/privacy-policy">Privacy Policy</Link>
             <a href="#">Terms of Service</a>
