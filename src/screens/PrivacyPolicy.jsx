@@ -9,7 +9,7 @@ const PrivacyPolicy = () => {
         <div className="container text-center">
           <h1 className="heading-1 mb-4">Privacy <span className="text-accent">Policy</span></h1>
           <p className="text-lead max-w-2xl mx-auto">
-            Last updated: September 9, 2026
+            Last updated: December 21, 2026
           </p>
         </div>
       </section>
@@ -22,15 +22,13 @@ const PrivacyPolicy = () => {
             Zyra Documents Clearance Services FZ-LLC ("Zyra," "we," "us") provides document clearance and PRO services in the United Arab Emirates, including visa and Emirates ID processing, immigration and GDRFA services, MOHRE and labour approvals, trade licence and company formation support, and medical typing and document follow-up. This policy explains what personal data we collect, why, and how you can control it.
           </p>
 
-          <div className="bg-blue-50 border-l-4 border-accent p-4 mb-8 text-sm text-gray-800">
-            <strong>Important note before publishing:</strong> Please have this document reviewed by a UAE-qualified lawyer — it is drafted to standard practice, not legal advice.
-          </div>
-
           <h2 className="text-2xl font-bold text-primary mt-8 mb-4">Who we are</h2>
           <p className="mb-6">
-            Zyra Documents Clearance Services FZ-LLC, trading as ZYRA Documents Clearance Services, licensed by the Ras Al Khaimah Economic Zone Authority (RAKEZ), licence no. 47036317. 
+            Zyra Documents Clearance Services FZ-LLC, trading as ZYRA Business Hub, licensed by the Ras Al Khaimah Economic Zone Authority (RAKEZ), licence no. 47036317. 
             <br />
-            <strong>Registered office:</strong> C2-01, M2 Floor, Burj Nahar Complex, Al Muteena, Deira, Dubai, UAE. 
+            <strong>Registered office:</strong> CWEP8641, Compass Building, Al Shohada Road, Al Hamra Industrial Zone-FZ, Ras Al Khaimah, UAE.
+            <br />
+            <strong>Customer office:</strong> C2-01, M2 Floor, Burj Nahar Complex, Al Muteena, Deira, Dubai, UAE. 
             <br />
             <strong>Contact:</strong> <a href="mailto:zyrabusinesshub@gmail.com" className="text-accent hover:underline">zyrabusinesshub@gmail.com</a>, <a href="tel:+971547824637" className="text-accent hover:underline">+971 54 782 4637</a>.
           </p>
